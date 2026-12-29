@@ -8,20 +8,35 @@ html {
 
 .cards {
   font-family: "Montserrat", sans-serif;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
 }
 
 .user_card {
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.25);
+
   border-radius: 20px;
   overflow: hidden;
   background-color: white;
 
-  min-width: 200px;
+  min-width: 240px;
   max-width: 280px;
+  flex: 1 1 240px;
   text-align: center;
   margin: 20px;
 
   display: flex;
   flex-direction: column;
+}
+
+.user_card:hover {
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+.user_card:active {
+box-shadow: 0 0 20px rgba(0, 0, 0, 0.25);
+
 }
 
 .card_header {
@@ -80,6 +95,7 @@ html {
   display: flex;
   flex-direction: column;
   text-align: center;
+  flex-grow: 1;
 }
 
 .user_name {
@@ -98,6 +114,7 @@ html {
   color: #8a8c94;
   font-size: 0.8125rem;
   line-height: 1.6;
+  flex-grow: 1;
 }
 
 .card_buttons {
@@ -142,7 +159,8 @@ html {
   font-weight: 700;
   text-transform: uppercase;
   cursor: pointer;
-
+  font-family: inherit;
+  line-height: inherit;
 }
 
 .make_offer_btn:hover {
@@ -163,4 +181,18 @@ html {
   color: #8a8c94;
 }
 
+.star_icon_active {
+   color: rgb(228, 228, 10);
+  width: 22px;
+  height: 22px;
+  font-size: 12px;
 
+  border-radius: 50%;
+  background-color: white;
+  position: absolute;
+  bottom: -11px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
